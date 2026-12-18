@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api/mail";
+const API_URL = "https://bulk-mail-app-4-a43d.onrender.com/api/mail";
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
